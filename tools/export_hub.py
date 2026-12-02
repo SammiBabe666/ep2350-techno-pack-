@@ -61,7 +61,7 @@ e = html.escape
 def lo(t):
     """Hub prose is lowercase. Keep code spans as written."""
     parts = re.split(r"(`[^`]*`)", t)
-    return "".join(f"<code>{e(p[1:-1])}</code>" if p.startswith("`") else e(p.lower())
+    return "".join(f'<code class="ic">{e(p[1:-1])}</code>' if p.startswith("`") else e(p.lower())
                    for p in parts)
 
 
@@ -274,6 +274,7 @@ PAGE_CSS = """
 @media(max-width:560px){.packhead{padding:20px 16px 18px}.tag{display:none}}
 .btn.orange{background:#ff5a1f!important}
 .status{font:11px var(--mono);color:var(--o);margin:0 0 6px;text-transform:lowercase}
+dd code.ic,.lead code.ic,.cdesc code.ic,.sdesc code.ic{display:inline;margin:0;padding:1px 4px;font-size:.92em}
 .qref td,.qref th{text-align:center}.qref td:first-child,.qref th:first-child{text-align:left}
 .qref .s2{color:var(--o);font-weight:700}.qref .s0{color:var(--line)}
 /* CONCRETE PULSE: black, concrete grey, steel, warning red */
