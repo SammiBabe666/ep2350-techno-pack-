@@ -27,7 +27,7 @@ The orange button steps through the mic's own built-in **no-effect** position an
 | **0** | **CLEAN SIGNAL** | A completely clean, unaffected performance position: your real voice, with the pack's samples still on the white and grey buttons. | Does nothing, on purpose. The position stays clean however you move. | Does nothing, on purpose. | None. |
 | **1** | **PRESSURE DROP** | Make the voice heavy and physical: low end forward, controlled saturation, and a pulse that moves on the beat. | Drives the saturation: distortion mix rises. | Slam: distortion amount jumps from 10 to 35 for a moment. | Sine at 2.17 Hz (one cycle per beat at 130 BPM), ±0.08 on the low-pass: the top end breathes with the kick. |
 | **2** | **STEEL ROTOR** | Turn the voice into a machine part: metallic resonance and rhythmic mechanical movement. | Adds steel: ring-modulator mix rises. | Rattle: the 16th echoes' feedback jumps from 0.35 to 0.75. | Sine at 4.33 Hz (one cycle per 8th note at 130 BPM), ±0.15 on the resonant band: the rotor. |
-| **3** | **TUNNEL FEEDBACK** | Dark spatial echoes, filtered feedback and the size of an empty warehouse. | Floods the tunnel: delay wet level rises. | Feedback swell: echo jumps from 0.60 to 0.82 and the repeats build before fading. | Very slow sine (one cycle every 12.5 s), ±0.10 on the repeats' low-pass: the tunnel opens and closes. |
+| **3** | **TUNNEL FEEDBACK** | Dark spatial echoes, filtered feedback and the size of an empty warehouse. | Floods the tunnel: delay wet level rises. | Feedback swell: echo jumps from 0.60 to 0.82 and the repeats build before fading. | Very slow sine (one cycle every 10 s), ±0.10 on the repeats' low-pass: the tunnel opens and closes. |
 
 ## The effects
 
@@ -85,7 +85,7 @@ handle `{"row": 3, "param": "mix", "depth": 0.55}` · shake `{"row": 3, "param":
 handle `{"row": 2, "param": "mix", "depth": 0.5}` · shake `{"row": 4, "param": "echo", "depth": 0.4}` · LFO `{"row": 3, "param": "CUTOFF", "depth": 0.15, "shape": "sine", "speed": 4.33, "phase": 0}`
 
 **3. TUNNEL FEEDBACK** · SAMPLE → HIGHPASS (cutoff 0.08) → LOWPASS (cutoff 0.6) → DELAY (time 0.347, echo 0.6, wet-level 0.3, dry-level 1.0, cross-feed 0.6, lowpass-cutoff 0.25, highpass-cutoff 0.3, balance 0.5) → REVERB (time 0.9, wet-level 0.22, dry-level 1.0, spring-mix 0.0, highpass-cutoff 0.3)  
-handle `{"row": 3, "param": "wet-level", "depth": 0.55}` · shake `{"row": 3, "param": "echo", "depth": 0.22}` · LFO `{"row": 3, "param": "lowpass-cutoff", "depth": 0.1, "shape": "sine", "speed": 0.08, "phase": 0}`
+handle `{"row": 3, "param": "wet-level", "depth": 0.55}` · shake `{"row": 3, "param": "echo", "depth": 0.22}` · LFO `{"row": 3, "param": "lowpass-cutoff", "depth": 0.1, "shape": "sine", "speed": 0.1, "phase": 0}`
 
 Each effect is also in [`presets/`](presets/) as its own JSON, and in the hub's [ND FX Maker](https://sammibabe666.github.io/unofficial-TE-FX-mic-hub/build.html).
 

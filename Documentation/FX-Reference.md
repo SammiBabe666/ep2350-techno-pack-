@@ -110,7 +110,7 @@ Tempo: 130 BPM.
 
 **Parameters:** SAMPLE → HIGHPASS (cutoff 0.08) → LOWPASS (cutoff 0.6) → DELAY (time 0.347, echo 0.6, wet-level 0.3, dry-level 1.0, cross-feed 0.6, lowpass-cutoff 0.25, highpass-cutoff 0.3, balance 0.5) → REVERB (time 0.9, wet-level 0.22, dry-level 1.0, spring-mix 0.0, highpass-cutoff 0.3)
 
-**Modulation:** handle `{"row": 3, "param": "wet-level", "depth": 0.55}` · shake `{"row": 3, "param": "echo", "depth": 0.22}` · LFO `{"row": 3, "param": "lowpass-cutoff", "depth": 0.1, "shape": "sine", "speed": 0.08, "phase": 0}` · trigger row 0
+**Modulation:** handle `{"row": 3, "param": "wet-level", "depth": 0.55}` · shake `{"row": 3, "param": "echo", "depth": 0.22}` · LFO `{"row": 3, "param": "lowpass-cutoff", "depth": 0.1, "shape": "sine", "speed": 0.1, "phase": 0}` · trigger row 0
 
 | Handle | What you hear |
 |---|---|
@@ -120,7 +120,7 @@ Tempo: 130 BPM.
 
 - **Handle:** Floods the tunnel: delay wet level rises. Linear. Feedback rests at 0.60 and peaks at 0.82, so it always decays.
 - **Shake:** Feedback swell: echo jumps from 0.60 to 0.82 and the repeats build before fading.
-- **LFO:** Very slow sine (one cycle every 12.5 s), ±0.10 on the repeats' low-pass: the tunnel opens and closes.
+- **LFO:** Very slow sine (one cycle every 10 s), ±0.10 on the repeats' low-pass: the tunnel opens and closes.
 - **Perform:** One word on the last beat of a phrase, then pull back and let the tunnel answer. For a breakdown, push in and shake.
 - **Source material:** Single words, breaths, long notes, and the tunnel stab.
 - **Use for:** Breakdowns, intros, outros, dub-techno answers.

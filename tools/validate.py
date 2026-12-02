@@ -15,6 +15,7 @@ Checks
   * worst-case modulation: LFO bipolar (base ± depth), and handle + shake + LFO
     depths summed where they touch the same parameter — all stay in range
   * delay feedback (echo) never above 0.85 in that worst case
+  * LFO speed within 0.1-8 (the hub forge's range)
   * no two presets with an identical chain
   * samples named 1.wav-4.wav, valid playmodes, WAV mono/stereo ≤ 96 kHz
   * disk payload fits ≈1 MB the way the hub builder counts it:
@@ -88,6 +89,8 @@ def check_preset(p, where, errors):
             continue
         if kind == "lfo" and m.get("shape") not in SHAPES:
             errors.append(f"{where}: bad lfo shape {m.get('shape')}")
+        if kind == "lfo" and not 0.1 <= m.get("speed", 0) <= 8:
+            errors.append(f"{where}: lfo speed {m.get('speed')} outside 0.1..8 (hub forge range)")
         if m.get("target") == "lfo":
             if kind != "handle" or m.get("param") != "speed" or not p.get("lfo"):
                 errors.append(f"{where}: {kind} lfo target not allowed")

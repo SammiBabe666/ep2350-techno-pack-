@@ -229,7 +229,7 @@ PRESETS = [
         "handle": {"row": 3, "param": "wet-level", "depth": 0.55},
         "shake": {"row": 3, "param": "echo", "depth": 0.22},
         "lfo": {"row": 3, "param": "lowpass-cutoff", "depth": 0.1, "shape": "sine",
-                "speed": 0.08, "phase": 0},
+                "speed": 0.1, "phase": 0},
         "trigger": {"row": 0},
         "processing": "SAMPLE → HIGHPASS → LOWPASS (dark) → dotted-8th DELAY, cross-fed, "
                       "wet on the handle → long REVERB.",
@@ -240,7 +240,7 @@ PRESETS = [
         "curve": "Linear. Feedback rests at 0.60 and peaks at 0.82, so it always decays.",
         "shake_text": "Feedback swell: echo jumps from 0.60 to 0.82 and the repeats build "
                       "before fading.",
-        "lfo_text": "Very slow sine (one cycle every 12.5 s), ±0.10 on the repeats' "
+        "lfo_text": "Very slow sine (one cycle every 10 s), ±0.10 on the repeats' "
                     "low-pass: the tunnel opens and closes.",
         "live": "One word on the last beat of a phrase, then pull back and let the tunnel "
                 "answer. For a breakdown, push in and shake.",
