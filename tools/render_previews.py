@@ -140,6 +140,25 @@ def pitched(x, ratio):
     return varispeed(x, ratio)
 
 
+def split_hits(x, gap=0.08):
+    """Cut a recording into its separate hits (quiet gaps of at least `gap` s between them)."""
+    e = np.convolve(np.abs(x), np.ones(221) / 221, "same")
+    on = e > 0.06 * e.max()
+    hits, i, n = [], 0, len(x)
+    while i < n:
+        if not on[i]:
+            i += 1
+            continue
+        j = i
+        while j < n and (on[j] or (j + int(gap * SR) < n and on[j:j + int(gap * SR)].any())):
+            j += 1
+        h = x[max(0, i - 150): j + 300].copy()
+        h[-300:] *= np.linspace(1, 0, 300)
+        hits.append(h)
+        i = j
+    return hits
+
+
 def seg(x, bar, start, n=2):
     s = int(start * bar * SR)
     return x[s: s + int(n * bar * SR)]
@@ -205,9 +224,10 @@ def neon():
     tt = np.arange(len(b)) / SR
     saw = 2 * np.mod(tt * (140 / 60), 1) - 1
     b = b + band(b, 150, 700) * 0.6 * saw
-    v = np.zeros(len(b))
-    for k in range(4):
-        at(v, chop, k * NE_BAR / 2 + NE_BEAT * 0.5)
+    hits = split_hits(chop)                              # the recording's four sung hits,
+    v = np.zeros(len(b))                                 # re-placed on the 140 bpm beats
+    for k in range(8):
+        at(v, hits[k % len(hits)], k * NE_BEAT)
     v = delay(v, NE_BEAT / 2, 0.3, np.interp(np.arange(len(v) + SR) / SR,
                                              [0, 2 * NE_BAR], [0.18, 0.6]), 0.4, 4000, 1.0)
     at(out, b, 4 * NE_BAR)
@@ -216,12 +236,11 @@ def neon():
     c = tile(pump, 2 * NE_BAR) * 0.5 * np.linspace(1, 0.3, int(2 * NE_BAR * SR))
     at(out, c, 6 * NE_BAR)
     voc = np.zeros(int(2 * NE_BAR * SR))
-    for k, r in enumerate((1.5, 1.6, 1.8, 2.0)):
-        p = np.zeros(int(NE_BAR * SR))
-        at(p, chop, 0)
-        h = pitched(chop, r)
-        at(p, h * 0.55, 0)
-        at(voc, p, k * NE_BAR / 2)
+    for k in range(8):                                   # each hit with its harmony, which
+        r = 1.5 + 0.5 * k / 7                            # bends from a fifth to an octave
+        hit = hits[k % len(hits)]
+        at(voc, hit, k * NE_BEAT)
+        at(voc, pitched(hit, r) * 0.55, k * NE_BEAT)
     spark = delay(voc, 0.75 * NE_BEAT, 0.5, 0.45, 0.85, 3800, 3.0)
     at(out, hall(spark, 0.2, 0.5, 0.8, 6000) * 0.8, 6 * NE_BAR)
     return limit(out[: int((L + 3.0) * SR)])

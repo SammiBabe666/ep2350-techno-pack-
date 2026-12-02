@@ -398,7 +398,7 @@ PRESETS = [
 
 # ---------------------------------------------------------------------------
 # Samples (white button = select, grey button = play)
-# Synthesized from scratch by tools/generate_samples.py.
+# Made by tools/generate_samples.py: seven synthesized, candy chop recorded by Nola Drift.
 # ---------------------------------------------------------------------------
 
 SAMPLES = {
@@ -434,7 +434,7 @@ SAMPLES = {
                  "that ducks on every kick. Seamless loop."},
         {"pos": 3, "name": "candy-chop", "label": "candy chop", "playmode": "oneshot",
          "fx": "CANDY RAVE",
-         "desc": "Synthesized \"oh-ey!\" vocal chop, bright and short, made to be "
-                 "harmonized and echoed."},
+         "desc": "Nola Drift's own vocal recording: four short, bright sung hits in a "
+                 "row, made to be harmonized and echoed."},
     ],
 }

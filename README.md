@@ -54,7 +54,7 @@ Every chain starts with `SAMPLE`, so the four samples play through whichever pos
 | **1.wav** | **concrete loop** (start/stop loop): Clean reference: 2-bar 130 BPM warehouse groove, four-to-the-floor kick, off-beat open hats, 16th closed hats and a dry clap. Seamless loop. | **rave piano** (start/stop loop): Clean reference: 2-bar 140 BPM rave piano riff, bright stacked chords moving A minor, F major, G major. Seamless loop. |
 | **2.wav** | **rumble loop** (start/stop loop): 2-bar 130 BPM rolling rumble: a distorted kick feeding a dark sub tail and an off-beat bass pulse. Seamless loop. | **starlight swell** (one-shot): Detuned supersaw chord swelling up over two bars, with a rising filter: the lift before the chorus. |
 | **3.wav** | **steel perc** (start/stop loop): 2-bar 130 BPM metallic percussion: FM clangs, ticking 16ths and a rim pattern, like a machine shop in time. Seamless loop. | **pump bass** (start/stop loop): 2-bar 140 BPM Eurodance groove: kick, off-beat bass and a pumping chord that ducks on every kick. Seamless loop. |
-| **4.wav** | **tunnel stab** (one-shot): Dark minor dub-chord stab with a short filtered tail, made to be echoed. | **candy chop** (one-shot): Synthesized "oh-ey!" vocal chop, bright and short, made to be harmonized and echoed. |
+| **4.wav** | **tunnel stab** (one-shot): Dark minor dub-chord stab with a short filtered tail, made to be echoed. | **candy chop** (one-shot): Nola Drift's own vocal recording: four short, bright sung hits in a row, made to be harmonized and echoed. |
 
 ## Quick reference
 
@@ -87,7 +87,7 @@ More: [Documentation/Installation.md](Documentation/Installation.md).
 
 ## EP-2350 compatibility
 
-Built against the [official EP-2350 guide](https://teenage.engineering/guides/ep-2350) using only documented effects and parameters: `SAMPLE`, `LOWPASS`, `HIGHPASS`, `EQUALISER`, `DIST`, `HARMONY`, `RING`, `DELAY`, `REVERB`. `DELAY`, `REVERB` and `HARMONY` appear at most once per chain. No `BUS` routing, no undocumented keys. Concrete Pulse uses 56% of the ≈1 MB disk (548,864 bytes in 4 KB blocks), Neon Euphoria 51% (499,712 bytes).
+Built against the [official EP-2350 guide](https://teenage.engineering/guides/ep-2350) using only documented effects and parameters: `SAMPLE`, `LOWPASS`, `HIGHPASS`, `EQUALISER`, `DIST`, `HARMONY`, `RING`, `DELAY`, `REVERB`. `DELAY`, `REVERB` and `HARMONY` appear at most once per chain. No `BUS` routing, no undocumented keys. Concrete Pulse uses 56% of the ≈1 MB disk (548,864 bytes in 4 KB blocks), Neon Euphoria 56% (548,864 bytes).
 
 Every config passes [`tools/validate.py`](tools/validate.py): strict JSON, four presets at `pos 0–3`, documented names and ranges only, every handle/shake/LFO combination in range in the worst case, delay feedback never above 0.85, the SAMPLE row with the trigger on it, samples `1.wav`–`4.wav` in an accepted format, payload within the disk limit. They also pass the hub's own installation checker. **This is static validation; the packs haven't been confirmed on a physical EP-2350 yet.**
 
@@ -116,7 +116,8 @@ releases/              the three download zips
 previews/              rendered preview demos (wav + mp3)
 tools/
   presets.py           every preset and sample defined once (edit here)
-  generate_samples.py  synthesizes the 8 samples (deterministic)
+  generate_samples.py  makes the 8 samples (7 synthesized, 1 from sources/; deterministic)
+sources/               Nola Drift's candy chop recording (48 kHz mono, no metadata)
   artwork.py           draws the artwork
   build.py             writes the pack folders, READMEs, docs and zips
   render_previews.py   renders the preview demos from the samples
@@ -132,7 +133,7 @@ python3 tools/generate_samples.py && python3 tools/build.py && python3 tools/ren
 
 ## Licence & commercial use
 
-Samples, presets, previews, artwork and documentation: **CC BY 4.0**. Use them in any music, including commercial releases, DJ sets, live sets and streams; credit "Nola Drift" where credits are listed. Scripts in `tools/`: MIT. See [LICENSE](LICENSE). No teenage engineering factory samples, proprietary assets, sampled records, commercial music or copies of commercial synth presets are included: every sound was synthesized from scratch.
+Samples, presets, previews, artwork and documentation: **CC BY 4.0**. Use them in any music, including commercial releases, DJ sets, live sets and streams; credit "Nola Drift" where credits are listed. Scripts in `tools/`: MIT. See [LICENSE](LICENSE). No teenage engineering factory samples, proprietary assets, sampled records, commercial music or copies of commercial synth presets are included: seven sounds were synthesized from scratch and the candy chop is Nola Drift's own recording.
 
 ---
 

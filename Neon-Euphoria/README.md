@@ -91,14 +91,14 @@ Each effect is also in [`presets/`](presets/) as its own JSON, and in the hub's 
 
 ## The four samples
 
-White button picks a sample, grey plays it. All original, synthesized from scratch. Sample 1 is the clean reference sound that goes with position 0.
+White button picks a sample, grey plays it. All original: synthesized from scratch, except Neon Euphoria's candy chop, which is Nola Drift's own vocal recording. Sample 1 is the clean reference sound that goes with position 0.
 
 | Sample | Name | Mode | Made for | Description |
 |---|---|---|---|---|
 | 1.wav | **rave piano** | start/stop loop | position 0 · CLEAN SIGNAL | Clean reference: 2-bar 140 BPM rave piano riff, bright stacked chords moving A minor, F major, G major. Seamless loop. |
 | 2.wav | **starlight swell** | one-shot | position 1 · STARLIGHT LIFT | Detuned supersaw chord swelling up over two bars, with a rising filter: the lift before the chorus. |
 | 3.wav | **pump bass** | start/stop loop | position 2 · HANDS UP | 2-bar 140 BPM Eurodance groove: kick, off-beat bass and a pumping chord that ducks on every kick. Seamless loop. |
-| 4.wav | **candy chop** | one-shot | position 3 · CANDY RAVE | Synthesized "oh-ey!" vocal chop, bright and short, made to be harmonized and echoed. |
+| 4.wav | **candy chop** | one-shot | position 3 · CANDY RAVE | Nola Drift's own vocal recording: four short, bright sung hits in a row, made to be harmonized and echoed. |
 
 ## Quick reference
 

@@ -2,7 +2,8 @@
 """
 Synthesize the eight original samples for the EP-2350 TECHNO COLLECTION.
 
-Everything is generated from oscillators and noise: no recordings, no
+Seven samples are generated from oscillators and noise. The eighth, Neon
+Euphoria's candy chop, is Nola Drift's own vocal recording (sources/). No
 teenage engineering factory sounds, no third-party material, no presets or
 recordings from commercial records. Deterministic (fixed seed), 22.05 kHz,
 16-bit mono, peaks at -3 dBFS, TPDF dither. Loops are exactly two bars
@@ -330,17 +331,19 @@ def pump_bass():
 
 
 def candy_chop():
-    x = t(0.75)
-    f0 = np.interp(x, [0, 0.25, 0.32, 0.75], [460, 470, 560, 600])
-    oh = vowel(x, f0, [(450, 6, 1.0), (800, 8, 0.6), (2830, 12, 0.2)], 0.04)
-    eh = vowel(x, f0, [(560, 6, 1.0), (1850, 9, 0.7), (2550, 12, 0.3)], 0.04)
-    ee = vowel(x, f0, [(320, 6, 1.0), (2400, 9, 0.8), (3100, 12, 0.35)], 0.04)
-    m1 = np.clip((x - 0.27) / 0.06, 0, 1)
-    m2 = np.clip((x - 0.45) / 0.12, 0, 1)
-    v = (oh * (1 - m1) + eh * m1) * (1 - m2) + ee * m2
-    gap = 1 - 0.8 * np.exp(-((x - 0.29) / 0.022) ** 2)
-    amp = np.clip(x / 0.02, 0, 1) * np.clip((x[-1] - x) / 0.18, 0, 1) * gap
-    return fade(normalize(np.tanh(lp(v, 6000) * amp * 2.0)), 6, fin=False)
+    """Nola Drift's own recording (sources/candy-chop-recording.wav, 48 kHz mono, metadata
+    stripped): four short vocal hits. Trimmed to the hits, rumble removed, resampled to
+    22.05 kHz, faded and peaked at -3 dBFS like the synthesized samples."""
+    from scipy.signal import resample_poly
+    with wave.open(os.path.join(ROOT, "sources", "candy-chop-recording.wav")) as w:
+        assert w.getframerate() == 48000 and w.getnchannels() == 1
+        x = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(float) / 32768
+    x = resample_poly(x, 147, 320)                      # 48 kHz -> 22.05 kHz
+    x = hp(x, 70)                                       # handling rumble
+    e = np.convolve(np.abs(x), np.ones(441) / 441, "same")
+    on = np.where(e > 0.05 * e.max())[0]
+    x = x[max(0, on[0] - int(0.03 * SR)): min(len(x), on[-1] + int(0.15 * SR))]
+    return fade(normalize(x), 10)
 
 
 GENERATORS = {

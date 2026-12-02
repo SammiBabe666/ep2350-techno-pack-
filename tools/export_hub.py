@@ -357,7 +357,7 @@ def docs_section(disk_cp, disk_ne):
 <li>no compressor, sidechain, gate, shimmer reverb or tempo sync: the ep–2350 doesn't have them, so nothing here pretends to. two fx are marked <i>closest achievable interpretation</i> and explain what they do instead.</li></ul>
 <h3 id="specs">technical specifications</h3>
 <div class="tablewrap"><table><tr><th>item</th><th>concrete pulse</th><th>neon euphoria</th></tr>
-<tr><td><b>samples</b></td><td colspan="2">wav pcm · 22,050 hz · 16‑bit · mono · synthesized from scratch (deterministic, fixed seed) · no teenage engineering factory sounds, no sampled records, no commercial presets</td></tr>
+<tr><td><b>samples</b></td><td colspan="2">wav pcm · 22,050 hz · 16‑bit · mono · seven synthesized from scratch (deterministic, fixed seed), the candy chop recorded by <span class="nd">Nola Drift</span> · no teenage engineering factory sounds, no sampled records, no commercial presets</td></tr>
 <tr><td><b>levels</b></td><td colspan="2">peaks −3 dbfs, tpdf dither, loops are two bars and repeat without a click</td></tr>
 <tr><td><b>disk payload</b></td><td>{disk_cp}</td><td>{disk_ne}</td></tr>
 <tr><td><b>tempo</b></td><td>130 bpm · 16th 0.115 s · dotted 8th 0.346 s · beat pulse 2.17 hz · rotor 4.33 hz</td><td>140 bpm · quarter 0.429 s · 8th 0.214 s · dotted 8th 0.321 s · pump 2.33 hz · sparkle 4.67 hz</td></tr>
@@ -495,7 +495,7 @@ def write_page(hub):
 <p class="lead">{lo(DESC)}</p>
 <div class="stats"><div><b>2</b>packs</div><div><b>8</b>positions</div><div><b>8</b>original samples</div><div><b>free</b>commercial use</div><div data-dlwrap hidden><b data-dl="technoall">0</b>lifetime downloads</div></div>
 <div class="cta"><a class="button primary" href="{zall_link}" {dl_attrs(ALL_KEY)}>download the complete collection ({zip_kb(ALL_ZIP)}) ↓</a><a class="button" href="./?assist=techno#assistant">install assistant</a><a class="button" href="#docs">install guide</a><a class="button" href="{REPO}">github ↗</a></div>
-<p class="note">an independent community project by <span class="nd">Nola Drift</span> · original synthesized sounds, free for any music including commercial releases · unofficial fan project, not made or endorsed by teenage engineering.</p>
+<p class="note">an independent community project by <span class="nd">Nola Drift</span> · original sounds (synthesized, plus one recorded voice), free for any music including commercial releases · unofficial fan project, not made or endorsed by teenage engineering.</p>
 </div>{art_hero()}</div>
 
 <section style="padding-top:40px"><div class="secnum">00</div><h2>two sides of the same dance floor</h2>

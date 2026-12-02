@@ -91,7 +91,7 @@ Each effect is also in [`presets/`](presets/) as its own JSON, and in the hub's 
 
 ## The four samples
 
-White button picks a sample, grey plays it. All original, synthesized from scratch. Sample 1 is the clean reference sound that goes with position 0.
+White button picks a sample, grey plays it. All original: synthesized from scratch, except Neon Euphoria's candy chop, which is Nola Drift's own vocal recording. Sample 1 is the clean reference sound that goes with position 0.
 
 | Sample | Name | Mode | Made for | Description |
 |---|---|---|---|---|

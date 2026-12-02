@@ -24,7 +24,7 @@ The mic already has a built-in no-effect position before preset `pos 0`. This co
 
 ## Samples
 
-Everything is synthesized in `tools/generate_samples.py` with a fixed seed: kicks from pitch-swept sines, hats from filtered noise, FM clangs, a comb-filter rumble tail, additive "rave piano" partials, 7-voice detuned saw stacks, and formant-filtered pulse trains for the "oh-ey" chop. Chord progressions and patterns are generic genre building blocks written for this pack; nothing imitates a specific record or commercial preset.
+Seven samples are synthesized in `tools/generate_samples.py` with a fixed seed: kicks from pitch-swept sines, hats from filtered noise, FM clangs, a comb-filter rumble tail, additive "rave piano" partials and 7-voice detuned saw stacks. The candy chop is a real voice: Nola Drift's own recording of four short sung hits, trimmed and converted by the same script. Chord progressions and patterns are generic genre building blocks written for this pack; nothing imitates a specific record or commercial preset.
 
 ## Limits we designed around
 
