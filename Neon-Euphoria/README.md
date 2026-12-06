@@ -25,7 +25,7 @@ The orange button steps through the mic's own built-in **no-effect** position an
 | Position | Effect | What it is | Handle | Shake | LFO |
 |---|---|---|---|---|---|
 | **0** | **CLEAN SIGNAL** | A completely clean, unaffected performance position: your real voice, with the rave piano and the rest of the pack's samples ready to play. | Does nothing, on purpose. The position stays clean however you move. | Does nothing, on purpose. | None. |
-| **1** | **STARLIGHT LIFT** | Bright, spacious, uplifting: the chorus lift of a 90s rave anthem. | Lifts into the hall: reverb wet level rises. | Stretch: reverb time jumps from 0.80 to 0.95 for a long tail. | Slow sine (one cycle every 4 s), ±0.12 on the air band: shimmer. |
+| **1** | **STARLIGHT LIFT** | Bright, spacious, uplifting: the chorus lift of a 90s rave anthem. | Lifts into the hall: reverb wet level rises. | Stretch: reverb time jumps from 0.75 to 0.89 for a long tail. | Slow sine (one cycle every 4 s), ±0.12 on the air band: shimmer. |
 | **2** | **HANDS UP** | Energetic rhythmic pumping, movement and vocal excitement. | Brings in the bounce: 8th-note echo wet level rises. | Fire up: drive mix jumps from 0.10 to 0.50 for a shouted moment. | Sawtooth at 2.33 Hz (one cycle per beat at 140 BPM), ±0.35 on the body band: the pump. |
 | **3** | **CANDY RAVE** | Playful pitch character, colourful echoes and sparkling space. | Bends the harmony: from a fifth up (1.5) to an octave up (2.0). | Echo pile-up: feedback jumps from 0.45 to 0.80. | Random steps at 4.67 Hz (8th notes at 140 BPM), ±0.20 on the echoes' tone: sparkle. |
 
@@ -78,13 +78,13 @@ Every chain starts with `SAMPLE` (row 0, the trigger row), so the pack's sounds 
 **0. CLEAN SIGNAL** · SAMPLE  
 handle none · shake none · LFO none
 
-**1. STARLIGHT LIFT** · SAMPLE → HIGHPASS (cutoff 0.12) → EQUALISER (CUTOFF 0.85, Q 0.3, GAIN 0.3) → HARMONY (dry-level 0.8, pitch 2.0) → DELAY (time 0.429, echo 0.35, wet-level 0.15, dry-level 1.0, cross-feed 0.5, lowpass-cutoff 0.7, highpass-cutoff 0.4, balance 0.5) → REVERB (time 0.8, wet-level 0.3, dry-level 1.0, spring-mix 0.0, highpass-cutoff 0.45)  
+**1. STARLIGHT LIFT** · SAMPLE → HIGHPASS (cutoff 0.12) → EQUALISER (CUTOFF 0.85, Q 0.3, GAIN 0.3) → HARMONY (dry-level 0.8, pitch 2.0) → DELAY (time 0.429, echo 0.35, wet-level 0.15, dry-level 1.0, cross-feed 0.45, lowpass-cutoff 0.7, highpass-cutoff 0.4, balance 0.5) → REVERB (time 0.75, wet-level 0.3, dry-level 1.0, spring-mix 0.0, highpass-cutoff 0.45)  
 handle `{"row": 5, "param": "wet-level", "depth": 0.5}` · shake `{"row": 5, "param": "time", "depth": 0.15}` · LFO `{"row": 2, "param": "GAIN", "depth": 0.12, "shape": "sine", "speed": 0.25, "phase": 0}`
 
 **2. HANDS UP** · SAMPLE → HIGHPASS (cutoff 0.1) → EQUALISER (CUTOFF 0.35, Q 0.25, GAIN 0.0) → EQUALISER (CUTOFF 0.7, Q 0.4, GAIN 0.25) → DIST (amount 4.0, mix 0.1, lowpass-cutoff 0.8, highpass-cutoff 0.2) → DELAY (time 0.214, echo 0.3, wet-level 0.18, dry-level 1.0, cross-feed 0.4, lowpass-cutoff 0.6, highpass-cutoff 0.35, balance 0.5)  
 handle `{"row": 5, "param": "wet-level", "depth": 0.45}` · shake `{"row": 4, "param": "mix", "depth": 0.4}` · LFO `{"row": 2, "param": "GAIN", "depth": 0.35, "shape": "sawtooth", "speed": 2.33, "phase": 0}`
 
-**3. CANDY RAVE** · SAMPLE → HIGHPASS (cutoff 0.12) → HARMONY (dry-level 0.7, pitch 1.5) → DELAY (time 0.322, echo 0.45, wet-level 0.3, dry-level 1.0, cross-feed 0.85, lowpass-cutoff 0.7, highpass-cutoff 0.3, balance 0.5) → REVERB (time 0.55, wet-level 0.18, dry-level 1.0, spring-mix 0.0, highpass-cutoff 0.4)  
+**3. CANDY RAVE** · SAMPLE → HIGHPASS (cutoff 0.12) → HARMONY (dry-level 0.7, pitch 1.5) → DELAY (time 0.322, echo 0.36, wet-level 0.3, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.7, highpass-cutoff 0.3, balance 0.5) → REVERB (time 0.55, wet-level 0.18, dry-level 1.0, spring-mix 0.0, highpass-cutoff 0.4)  
 handle `{"row": 2, "param": "pitch", "depth": 0.5}` · shake `{"row": 3, "param": "echo", "depth": 0.35}` · LFO `{"row": 3, "param": "lowpass-cutoff", "depth": 0.2, "shape": "random", "speed": 4.67, "phase": 0}`
 
 Each effect is also in [`presets/`](presets/) as its own JSON, and in the hub's [ND FX Maker](https://sammibabe666.github.io/unofficial-TE-FX-mic-hub/build.html).

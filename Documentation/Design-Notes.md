@@ -20,7 +20,7 @@ The mic already has a built-in no-effect position before preset `pos 0`. This co
 
 - **STARLIGHT LIFT**: the mic has no shimmer reverb, so a quiet `HARMONY` octave sits in front of a bright air EQ, quarter-note echoes and a long hall. A slow LFO glitters the air band. Handle lifts into the hall; shake stretches the tail.
 - **HANDS UP**: the mic has no compressor or sidechain. The pump is a beat-rate **sawtooth LFO** on a broad low-mid EQ band (−0.35 ↔ +0.35), which reads as a body that ducks and swells with the kick. Presence EQ and light drive add excitement; handle brings in 8th-note echoes, shake fires the drive.
-- **CANDY RAVE**: `HARMONY` a perfect fifth up (1.5) that the handle bends to an octave (2.0), through deliberately cartoonish in-between pitches. Dotted-8th ping-pong echoes (cross-feed 0.85) with a random-step LFO on their tone make the sparkle.
+- **CANDY RAVE**: `HARMONY` a perfect fifth up (1.5) that the handle bends to an octave (2.0), through deliberately cartoonish in-between pitches. Dotted-8th ping-pong echoes (cross-feed 0.15) with a random-step LFO on their tone make the sparkle.
 
 ## Samples
 
