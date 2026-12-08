@@ -27,7 +27,7 @@ The orange button steps through the mic's own built-in **no-effect** position an
 | **0** | **CLEAN SIGNAL** | A completely clean, unaffected performance position: your real voice, with the pack's samples still on the white and grey buttons. | Does nothing, on purpose. The position stays clean however you move. | Does nothing, on purpose. | None. |
 | **1** | **PRESSURE DROP** | Make the voice heavy and physical: low end forward, controlled saturation, and a pulse that moves on the beat. | Drives the saturation: distortion mix rises. | Slam: distortion amount jumps from 10 to 35 for a moment. | Sine at 2.17 Hz (one cycle per beat at 130 BPM), ±0.08 on the low-pass: the top end breathes with the kick. |
 | **2** | **STEEL ROTOR** | Turn the voice into a machine part: metallic resonance and rhythmic mechanical movement. | Adds steel: ring-modulator mix rises. | Rattle: the 16th echoes' feedback jumps from 0.35 to 0.75. | Sine at 4.33 Hz (one cycle per 8th note at 130 BPM), ±0.15 on the resonant band: the rotor. |
-| **3** | **TUNNEL FEEDBACK** | Dark spatial echoes, filtered feedback and the size of an empty warehouse. | Floods the tunnel: delay wet level rises. | Feedback swell: echo jumps from 0.47 to 0.64 and the repeats build before fading. | Very slow sine (one cycle every 10 s), ±0.10 on the repeats' low-pass: the tunnel opens and closes. |
+| **3** | **TUNNEL FEEDBACK** | Dark spatial echoes, filtered feedback and the size of an empty warehouse. | Floods the tunnel: delay wet level rises. | Feedback swell: echo jumps from 0.44 to 0.59 and the repeats build before fading. | Very slow sine (one cycle every 10 s), ±0.10 on the repeats' low-pass: the tunnel opens and closes. |
 
 ## The effects
 

@@ -25,9 +25,9 @@ The orange button steps through the mic's own built-in **no-effect** position an
 | Position | Effect | What it is | Handle | Shake | LFO |
 |---|---|---|---|---|---|
 | **0** | **CLEAN SIGNAL** | A completely clean, unaffected performance position: your real voice, with the rave piano and the rest of the pack's samples ready to play. | Does nothing, on purpose. The position stays clean however you move. | Does nothing, on purpose. | None. |
-| **1** | **STARLIGHT LIFT** | Bright, spacious, uplifting: the chorus lift of a 90s rave anthem. | Lifts into the hall: reverb wet level rises. | Stretch: reverb time jumps from 0.75 to 0.89 for a long tail. | Slow sine (one cycle every 4 s), ±0.12 on the air band: shimmer. |
+| **1** | **STARLIGHT LIFT** | Bright, spacious, uplifting: the chorus lift of a 90s rave anthem. | Lifts into the hall: reverb wet level rises. | Stretch: reverb time jumps from 0.63 to 0.74 for a long tail. | Slow sine (one cycle every 4 s), ±0.12 on the air band: shimmer. |
 | **2** | **HANDS UP** | Energetic rhythmic pumping, movement and vocal excitement. | Brings in the bounce: 8th-note echo wet level rises. | Fire up: drive mix jumps from 0.10 to 0.50 for a shouted moment. | Sawtooth at 2.33 Hz (one cycle per beat at 140 BPM), ±0.35 on the body band: the pump. |
-| **3** | **CANDY RAVE** | Playful pitch character, colourful echoes and sparkling space. | Bends the harmony: from a fifth up (1.5) to an octave up (2.0). | Echo pile-up: feedback jumps from 0.45 to 0.80. | Random steps at 4.67 Hz (8th notes at 140 BPM), ±0.20 on the echoes' tone: sparkle. |
+| **3** | **CANDY RAVE** | Playful pitch character, colourful echoes and sparkling space. | Bends the harmony: from a fifth up (1.5) to an octave up (2.0). | Echo pile-up: feedback jumps from 0.33 to 0.59. | Random steps at 4.67 Hz (8th notes at 140 BPM), ±0.20 on the echoes' tone: sparkle. |
 
 ## The effects
 

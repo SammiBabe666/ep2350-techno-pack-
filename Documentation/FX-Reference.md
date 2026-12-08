@@ -80,7 +80,7 @@ Tempo: 130 BPM.
 
 **Chain:** SAMPLE → HIGHPASS → RING at 330 Hz, mix on the handle → resonant EQ band rotating in 8ths → 16th-note DELAY → LOWPASS.
 
-**Parameters:** SAMPLE → HIGHPASS (cutoff 0.15) → RING (frequency 330.0, mix 0.12) → EQUALISER (CUTOFF 0.62, Q 0.75, GAIN 0.3) → DELAY (time 0.116, echo 0.30, wet-level 0.2, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.75, highpass-cutoff 0.35, balance 0.5) → LOWPASS (cutoff 0.9)
+**Parameters:** SAMPLE → HIGHPASS (cutoff 0.15) → RING (frequency 330.0, mix 0.12) → EQUALISER (CUTOFF 0.62, Q 0.75, GAIN 0.3) → DELAY (time 0.116, echo 0.28, wet-level 0.2, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.75, highpass-cutoff 0.35, balance 0.5) → LOWPASS (cutoff 0.9)
 
 **Modulation:** handle `{"row": 2, "param": "mix", "depth": 0.5}` · shake `{"row": 4, "param": "echo", "depth": 0.4}` · LFO `{"row": 3, "param": "CUTOFF", "depth": 0.15, "shape": "sine", "speed": 4.33, "phase": 0}` · trigger row 0
 
@@ -108,7 +108,7 @@ Tempo: 130 BPM.
 
 **Chain:** SAMPLE → HIGHPASS → LOWPASS (dark) → dotted-8th DELAY, cross-fed, wet on the handle → long REVERB.
 
-**Parameters:** SAMPLE → HIGHPASS (cutoff 0.08) → LOWPASS (cutoff 0.6) → DELAY (time 0.347, echo 0.47, wet-level 0.3, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.25, highpass-cutoff 0.3, balance 0.5) → REVERB (time 0.9, wet-level 0.22, dry-level 1.0, spring-mix 0.0, highpass-cutoff 0.3)
+**Parameters:** SAMPLE → HIGHPASS (cutoff 0.08) → LOWPASS (cutoff 0.6) → DELAY (time 0.347, echo 0.44, wet-level 0.3, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.25, highpass-cutoff 0.3, balance 0.5) → REVERB (time 0.75, wet-level 0.22, dry-level 1.0, spring-mix 0.0, highpass-cutoff 0.3)
 
 **Modulation:** handle `{"row": 3, "param": "wet-level", "depth": 0.55}` · shake `{"row": 3, "param": "echo", "depth": 0.22}` · LFO `{"row": 3, "param": "lowpass-cutoff", "depth": 0.1, "shape": "sine", "speed": 0.1, "phase": 0}` · trigger row 0
 
@@ -119,7 +119,7 @@ Tempo: 130 BPM.
 | 100% | Wet 0.85: echoes as loud as the voice. |
 
 - **Handle:** Floods the tunnel: delay wet level rises. Linear. Feedback rests at 0.60 and peaks at 0.82, so it always decays.
-- **Shake:** Feedback swell: echo jumps from 0.47 to 0.64 and the repeats build before fading.
+- **Shake:** Feedback swell: echo jumps from 0.44 to 0.59 and the repeats build before fading.
 - **LFO:** Very slow sine (one cycle every 10 s), ±0.10 on the repeats' low-pass: the tunnel opens and closes.
 - **Perform:** One word on the last beat of a phrase, then pull back and let the tunnel answer. For a breakdown, push in and shake.
 - **Source material:** Single words, breaths, long notes, and the tunnel stab.
@@ -172,7 +172,7 @@ Tempo: 140 BPM.
 
 **Chain:** SAMPLE → HIGHPASS → air EQ (glittering) → HARMONY one octave up → quarter-note DELAY → REVERB hall, wet on the handle.
 
-**Parameters:** SAMPLE → HIGHPASS (cutoff 0.12) → EQUALISER (CUTOFF 0.85, Q 0.3, GAIN 0.3) → HARMONY (dry-level 0.8, pitch 2.0) → DELAY (time 0.429, echo 0.35, wet-level 0.15, dry-level 1.0, cross-feed 0.45, lowpass-cutoff 0.7, highpass-cutoff 0.4, balance 0.5) → REVERB (time 0.75, wet-level 0.3, dry-level 1.0, spring-mix 0.0, highpass-cutoff 0.45)
+**Parameters:** SAMPLE → HIGHPASS (cutoff 0.12) → EQUALISER (CUTOFF 0.85, Q 0.3, GAIN 0.3) → HARMONY (dry-level 0.8, pitch 2.0) → DELAY (time 0.429, echo 0.35, wet-level 0.15, dry-level 1.0, cross-feed 0.40, lowpass-cutoff 0.7, highpass-cutoff 0.4, balance 0.5) → REVERB (time 0.63, wet-level 0.22, dry-level 1.0, spring-mix 0.0, highpass-cutoff 0.45)
 
 **Modulation:** handle `{"row": 5, "param": "wet-level", "depth": 0.5}` · shake `{"row": 5, "param": "time", "depth": 0.15}` · LFO `{"row": 2, "param": "GAIN", "depth": 0.12, "shape": "sine", "speed": 0.25, "phase": 0}` · trigger row 0
 
@@ -183,7 +183,7 @@ Tempo: 140 BPM.
 | 100% | Wet 0.80: floating in the hall. |
 
 - **Handle:** Lifts into the hall: reverb wet level rises. Linear. The air boost moves between +0.18 and +0.42.
-- **Shake:** Stretch: reverb time jumps from 0.75 to 0.89 for a long tail.
+- **Shake:** Stretch: reverb time jumps from 0.63 to 0.74 for a long tail.
 - **LFO:** Slow sine (one cycle every 4 s), ±0.12 on the air band: shimmer.
 - **Perform:** Sing the hook at rest, push in on the last held note. A shake on the final word leaves a long glowing tail.
 - **Source material:** Sung hooks, long vowels, "oh" and "yeah" calls, and the starlight swell.
@@ -228,7 +228,7 @@ Tempo: 140 BPM.
 
 **Chain:** SAMPLE → HIGHPASS → HARMONY a fifth up, pitch on the handle → dotted-8th ping-pong DELAY with flickering tone → small REVERB.
 
-**Parameters:** SAMPLE → HIGHPASS (cutoff 0.12) → HARMONY (dry-level 0.7, pitch 1.5) → DELAY (time 0.322, echo 0.36, wet-level 0.3, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.7, highpass-cutoff 0.3, balance 0.5) → REVERB (time 0.55, wet-level 0.18, dry-level 1.0, spring-mix 0.0, highpass-cutoff 0.4)
+**Parameters:** SAMPLE → HIGHPASS (cutoff 0.12) → HARMONY (dry-level 0.7, pitch 1.5) → DELAY (time 0.322, echo 0.33, wet-level 0.3, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.7, highpass-cutoff 0.3, balance 0.5) → REVERB (time 0.55, wet-level 0.18, dry-level 1.0, spring-mix 0.0, highpass-cutoff 0.4)
 
 **Modulation:** handle `{"row": 2, "param": "pitch", "depth": 0.5}` · shake `{"row": 3, "param": "echo", "depth": 0.35}` · LFO `{"row": 3, "param": "lowpass-cutoff", "depth": 0.2, "shape": "random", "speed": 4.67, "phase": 0}` · trigger row 0
 
@@ -239,7 +239,7 @@ Tempo: 140 BPM.
 | 100% | Pitch 2.0: an octave up, pure candy. |
 
 - **Handle:** Bends the harmony: from a fifth up (1.5) to an octave up (2.0). Linear in pitch ratio, so the middle of the throw is between notes on purpose. Rest at either end for an in-tune harmony.
-- **Shake:** Echo pile-up: feedback jumps from 0.45 to 0.80.
+- **Shake:** Echo pile-up: feedback jumps from 0.30 to 0.30.
 - **LFO:** Random steps at 4.67 Hz (8th notes at 140 BPM), ±0.20 on the echoes' tone: sparkle.
 - **Perform:** Sing short phrases and bend the harmony on the last syllable. Leave the handle at rest or fully in when you need it in tune.
 - **Source material:** Short sung phrases, "oh-oh" hooks, whistles, and the candy chop.
